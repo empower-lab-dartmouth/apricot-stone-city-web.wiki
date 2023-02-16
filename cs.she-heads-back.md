@@ -11,3 +11,5 @@ Nane's eyes widen in disbelief. She has always dreamed of living somewhere like 
 Her mother responds, "Yes, really! But we have a lot of work to do...we need to start making this place feel more like home, starting by working towards our own little town!"
 
 ![DALL·E 2023-02-15 19 33 06](https://user-images.githubusercontent.com/81589236/219227402-293a9ff8-e7ca-4a0c-9673-fff28173ca4c.png)
+
+* How to build a city()
