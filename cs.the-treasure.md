@@ -1,13 +1,17 @@
-NOT DONE WITH THIS...need to edit and put in the house of robot stuff
+Nane takes a closer look at the paper-like object in her hands and realizes that this is not the greatest treasure in the valley. She looks up at the genie, confused and disappointed.
 
-"I wish to know the location of the greatest treasure hidden in this valley," Nane says, looking up at the genie.
+![DALL·E 2023-02-22 18 11 13 - worn treasure map, oil painting](https://user-images.githubusercontent.com/81589236/220784509-e50f25c9-dd94-4987-ba1f-582b742c16b9.png)
 
-The genie nods and reaches into his lamp, pulling out a dusty, worn map. "Here lies the greatest treasure of the valley," he says, handing them to Nane.
+"I asked for the greatest treasure in the valley, and you gave me a map. Where's the treasure?" Nane asks, feeling frustrated and unsure of what to do.
 
-Nane looks at the manuscripts with awe and reverence, realizing that they must be of great historical and cultural significance. She takes them from the genie, feeling a sense of wonder and excitement at the thought of unlocking their secrets.
+The genie chuckles, his mischievous grin returning. "You need to be more specific with your wishes, Nane. You asked to know where the greatest treasure was, so I have given you the map to that location, so that you can go and claim the treasure for yourself."
 
-"Thank you," she says to the genie, feeling grateful for the gift he has bestowed upon her.
+Nane looks down at the map, feeling slightly tricked but nevertheless overwhelmed by a sense of excitement and determination. She knows that this is her chance to uncover a treasure that has been hidden for generations, and she can't wait to get started.
 
-The genie nods and disappears back into the lamp, leaving Nane to marvel at the manuscripts. She knows that they are a priceless treasure, and she feels honored to have been given the chance to discover their secrets.
+"Thank you for the map," Nane says, feeling grateful for the genie's help. "I will be sure to use it wisely."
 
-Nane takes the manuscripts home, carefully handling them as she goes. She spends hours poring over their pages, trying to decipher their ancient script and understand their meaning. As she reads, she feels a sense of connection to the people who wrote them so many years ago, and she realizes that she has been given a gift that goes far beyond material wealth.
+The genie nods and disappears back into his lamp, leaving Nane to plot her course and begin her journey. As she looks at the map, she realizes that the treasure may not be easy to find, but she is determined to uncover its secrets and claim it as her own.
+
+With a sense of adventure and excitement, Nane sets out on her quest, ready to explore the valley and discover its greatest treasure. She knows that the journey will be long and challenging, but she is prepared to face whatever obstacles come her way. With the help of the genie's map, she is confident that she will find the treasure she seeks, and she can't wait to see what lies ahead.
+
+* [She heads out toward treasure]()
