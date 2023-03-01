@@ -14,4 +14,4 @@ The genie nods. "Yes, three wishes. Whatever you desire, I can make it come true
 
 Nane's mind races with possibilities. She has so many things she wants to ask for, but she knows she needs to choose carefully. Finally, she decides on her first wish: "I want to see the greatest treasure this valley holds."
 
-* [The genie gives her treasure](https://github.com/empower-lab-dartmouth/apricot-stone-city-web/wiki/cs.the-treasure)
+* [The genie gives her treasure](https://github.com/empower-lab-dartmouth/apricot-stone-city-web/wiki/cs.treasure-map)
