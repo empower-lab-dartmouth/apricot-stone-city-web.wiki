@@ -16,8 +16,11 @@ As she emerges from the corridor, Nane finds herself in a massive chamber filled
 
 Nane gasps, realizing that these robots must be the treasure that she has been seeking. She approaches one of the robots and runs her hand over its smooth surface, feeling a sense of wonder and awe at the incredible technology before her.
 
-Nane knows that she has discovered something truly special, something that will change the course of history. While the robots from before were pretty scary, she could sense that these gentle sleeping robots possibly held great potential, which is why they were being protected from visitors. Robots, in general, can do many things to help human beings, [which is why many people design robots today!
+Nane knows that she has discovered something truly special, something with the potential to change the course of history. While the small robots that tried to attack her were pretty scary, she could now guess that they were trying to keep her and others away from the treasure in front of her. Perhaps these gentle sleeping robots held great potential, which is why they were being protected from visitors. Robots, in general, can do many things to help human beings, [which is why many people design robots today](https://tumo.org/project/house-of-robots/)!
 
+Nane has been on her adventure for a while now, should she
+* [head back to her family](https://github.com/empower-lab-dartmouth/apricot-stone-city-web/wiki/cs.nane-heads-back), or
+* [talk to the genie](https://github.com/empower-lab-dartmouth/apricot-stone-city-web/wiki/cs.nane-heads-back)?
 
 
 
