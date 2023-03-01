@@ -14,4 +14,4 @@ The genie nods and disappears back into his lamp, leaving Nane to plot her cours
 
 With a sense of adventure and excitement, Nane sets out on her quest, ready to explore the valley and discover its greatest treasure. She knows that the journey will be long and challenging, but she is prepared to face whatever obstacles come her way. With the help of the genie's map, she is confident that she will find the treasure she seeks, and she can't wait to see what lies ahead.
 
-* [She heads out toward treasure](https://github.com/empower-lab-dartmouth/apricot-stone-city-web/wiki/cs.towards-treasure)
+* [She heads out toward treasure](https://github.com/empower-lab-dartmouth/apricot-stone-city-web/wiki/cs.house-of-robots)
