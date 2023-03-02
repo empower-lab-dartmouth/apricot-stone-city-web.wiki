@@ -20,7 +20,7 @@ Nane knows that she has discovered something truly special, something with the p
 
 Nane has been on her adventure for a while now, should she
 * [head back to her family](https://github.com/empower-lab-dartmouth/apricot-stone-city-web/wiki/cs.nane-heads-back), or
-* [talk to the genie](https://github.com/empower-lab-dartmouth/apricot-stone-city-web/wiki/cs.nane-heads-back)?
+* [talk to the genie](https://github.com/empower-lab-dartmouth/apricot-stone-city-web/wiki/cs.2nd-wish)?
 
 
 
