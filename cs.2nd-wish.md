@@ -8,6 +8,8 @@ Nane couldn't believe her luck. She eagerly took the manuscripts from the genie 
 
 But there was so much to take in, and Nane struggled to make sense of it all. That's when the genie stepped in once again. She helped Nane identify key aspects of the civilization described in the manuscripts, pointing out everything from faces in ancient texts to moving cars on the street.
 
+![DALL·E 2023-03-01 19 09 37 - genie helping black-haired girl read ancient armenian manuscripts, digital art](https://user-images.githubusercontent.com/81589236/222296029-09b934f2-fc82-4772-9afd-95ada9535a88.png)
+
 With the genie's help, Nane gained a deeper understanding of the valley and the people who had called it home. She felt a sense of connection to those who had come before her, and she was filled with gratitude for the genie's help in unlocking the secrets of the valley. As she closed the last manuscript, Nane knew that she would treasure the knowledge she had gained forever.
 
 * [Take a look at the manuscripts with the help of an AI yourself!](https://tumo.org/project/ai-meets-ancient-armenian-manuscripts/)
