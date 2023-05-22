@@ -1,6 +1,6 @@
-owners: @dylanedwardmoore
+owners: @anri77ok
 <br/>
-dev-owner: @dylanedwardmoore @anri77ok @horqurigandz
+dev-owner: @anri77ok @horqurigandz
 # Neighborhood: [Carol Arrives at ASC](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/n.Carol-Arrives-at-Apricot-Stone-City)
 <b>Story Event: </b>This scene introduces Carol, our main character, as her plane descends into the city.
 
