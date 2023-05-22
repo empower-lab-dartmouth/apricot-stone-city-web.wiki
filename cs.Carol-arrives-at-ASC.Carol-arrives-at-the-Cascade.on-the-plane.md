@@ -2,12 +2,13 @@ owners: @dylanedwardmoore
 <br/>
 dev-owner: @dylanedwardmoore @anri77ok @horqurigandz
 # Neighborhood: [Carol Arrives at ASC](https://github.com/empower-lab-dartmouth/apricot-stone-city/wiki/n.Carol-Arrives-at-Apricot-Stone-City)
-Story Event: This scene introduces Carol, our main character, as her plane descends into the city.
-Learning objective: 3-A-i Define supervised, unsupervised, and reinforcement learning algorithms, and give examples of human learning that are similar to each algorithm
+<b>Story Event: </b>This scene introduces Carol, our main character, as her plane descends into the city.
 
-EU: Both supervised and unsupervised learning algorithms find patterns in data. Supervised learning uses features to predict the class label supplied by a teacher; unsupervised learning groups similar instances together, creating its own classes. Reinforcement learning uses trial and error to find a policy for choosing actions that maximizes the reinforcement signal. 
+<b>Learning objective:</b> 3-A-i Define supervised, unsupervised, and reinforcement learning algorithms, and give examples of human learning that are similar to each algorithm
 
-Unpacked: Supervised learning is like being corrected by a coach. Unsupervised learning is like noticing that your store has three kinds of customers based on their distinctive purchasing patterns. Reinforcement learning is like trying different moves in a video game and seeing which yields the most points (greatest reward).
+<b>EU:</b> Both supervised and unsupervised learning algorithms find patterns in data. Supervised learning uses features to predict the class label supplied by a teacher; unsupervised learning groups similar instances together, creating its own classes. Reinforcement learning uses trial and error to find a policy for choosing actions that maximizes the reinforcement signal. 
+
+<b>Unpacked:</b> Supervised learning is like being corrected by a coach. Unsupervised learning is like noticing that your store has three kinds of customers based on their distinctive purchasing patterns. Reinforcement learning is like trying different moves in a video game and seeing which yields the most points (greatest reward).
 
 ## opening
 > <b>Welcome to Apricot Stone City, an interactive storytelling game.</b>
